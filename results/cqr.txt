@@ -1,0 +1,414 @@
++ for H in u_sample u_stated
++ for G in scale n_marks
++ SRC=log
++ '[' scale = n_marks ']'
++ for A in 0.2 0.1 0.05
++ echo '===== CQR heuristic=u_sample group=scale alpha=0.2 symmetric ====='
+===== CQR heuristic=u_sample group=scale alpha=0.2 symmetric =====
++ python3 /workspace/rehan1/cfmc/src/sscm5.py --meas /workspace/rehan1/cfmc/runs/laneM_rawmeas/results/qwen25vl7b_raw.jsonl --det /workspace/rehan1/cfmc/runs/laneF_detector/results/detect_qwen25vl.jsonl --group scale --heuristic u_sample --setcal mondrian --splits 200 --alpha 0.2 --deltas 0.02,0.05,0.1 --flips 0.0,0.1,0.25,0.4
+qwen25vl7b_raw.jsonl: 1280 items, group=scale, heuristic=u_sample, setcal=mondrian
+
+=== alpha=0.2  delta=0.02  detector flip=0.0 ===
+set[mondrian]  marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  (target >= 0.98)  size 1.017  empty 0.017
+set[global]   marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  size 1.000
+method        marginal   cov|linear      cov|log   med width
+global           0.804        0.816        0.791      7.9071
+plugin           0.806        0.806        0.807      7.2313
+union            0.849        0.828        0.870      9.1041
+sscm             0.809        0.806        0.811      7.2539
+sscm_global      0.806        0.806        0.807      7.2313
+oracle           0.806        0.806        0.807      7.2313
+cqr_global       0.800        0.944        0.655      7.5201
+cqr_plugin       0.800        0.800        0.800      7.4547
+cqr_union        0.890        0.978        0.802     10.7342
+cqr_sscm         0.801        0.803        0.800      7.5013
+cqr_oracle       0.800        0.800        0.800      7.4547
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +0.3 us/item (plug-in 37.5 us/item)
+
+=== alpha=0.2  delta=0.05  detector flip=0.0 ===
+set[mondrian]  marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  (target >= 0.95)  size 1.043  empty 0.043
+set[global]   marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  size 1.000
+method        marginal   cov|linear      cov|log   med width
+global           0.804        0.816        0.791      7.9071
+plugin           0.806        0.806        0.807      7.2313
+union            0.849        0.828        0.870      9.1041
+sscm             0.810        0.808        0.811      7.3132
+sscm_global      0.806        0.806        0.807      7.2313
+oracle           0.806        0.806        0.807      7.2313
+cqr_global       0.800        0.944        0.655      7.5201
+cqr_plugin       0.800        0.800        0.800      7.4547
+cqr_union        0.890        0.978        0.802     10.7342
+cqr_sscm         0.803        0.807        0.800      7.7236
+cqr_oracle       0.800        0.800        0.800      7.4547
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +1.4 us/item (plug-in 36.2 us/item)
+
+=== alpha=0.2  delta=0.1  detector flip=0.0 ===
+set[mondrian]  marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  (target >= 0.90)  size 1.088  empty 0.088
+set[global]   marg hit 1.000  P(in|linear)=1.000 P(in|log)=1.000  size 1.000
+method        marginal   cov|linear      cov|log   med width
+global           0.804        0.816        0.791      7.9071
+plugin           0.806        0.806        0.807      7.2313
+union            0.849        0.828        0.870      9.1041
+sscm             0.813        0.810        0.815      7.3855
+sscm_global      0.806        0.806        0.807      7.2313
+oracle           0.806        0.806        0.807      7.2313
+cqr_global       0.800        0.944        0.655      7.5201
+cqr_plugin       0.800        0.800        0.800      7.4547
+cqr_union        0.890        0.978        0.802     10.7342
+cqr_sscm         0.808        0.816        0.800      8.2093
+cqr_oracle       0.800        0.800        0.800      7.4547
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +2.9 us/item (plug-in 36.3 us/item)
+
+=== alpha=0.2  delta=0.02  detector flip=0.1 ===
+set[mondrian]  marg hit 0.984  P(in|linear)=0.982 P(in|log)=0.986  (target >= 0.98)  size 1.691  empty 0.000
+set[global]   marg hit 0.983  P(in|linear)=0.992 P(in|log)=0.974  size 1.831
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.798        0.809      7.0279
+union            0.848        0.827        0.869      9.0651
+sscm             0.833        0.826        0.840      8.5044
+sscm_global      0.842        0.826        0.859      8.7398
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.854        0.748      7.2819
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.881        0.968        0.794     10.4311
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +23.9 us/item (plug-in 36.1 us/item)
+
+=== alpha=0.2  delta=0.05  detector flip=0.1 ===
+set[mondrian]  marg hit 0.956  P(in|linear)=0.953 P(in|log)=0.959  (target >= 0.95)  size 1.487  empty 0.000
+set[global]   marg hit 0.951  P(in|linear)=0.975 P(in|log)=0.927  size 1.516
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.798        0.809      7.0279
+union            0.848        0.827        0.869      9.0651
+sscm             0.821        0.824        0.819      8.1952
+sscm_global      0.827        0.823        0.832      8.1966
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.854        0.748      7.2819
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.869        0.956        0.782      9.9600
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +17.8 us/item (plug-in 36.2 us/item)
+
+=== alpha=0.2  delta=0.1  detector flip=0.1 ===
+set[mondrian]  marg hit 0.916  P(in|linear)=0.922 P(in|log)=0.910  (target >= 0.90)  size 1.200  empty 0.013
+set[global]   marg hit 0.907  P(in|linear)=0.914 P(in|log)=0.900  size 1.074
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.798        0.809      7.0279
+union            0.848        0.827        0.869      9.0651
+sscm             0.813        0.813        0.812      7.6329
+sscm_global      0.809        0.808        0.811      7.3541
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.854        0.748      7.2819
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.823        0.882        0.763      8.8808
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +7.4 us/item (plug-in 36.1 us/item)
+
+=== alpha=0.2  delta=0.02  detector flip=0.25 ===
+set[mondrian]  marg hit 0.986  P(in|linear)=0.983 P(in|log)=0.989  (target >= 0.98)  size 1.881  empty 0.000
+set[global]   marg hit 0.985  P(in|linear)=0.990 P(in|log)=0.981  size 1.942
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.804        0.795        0.812      7.0068
+union            0.848        0.827        0.869      9.0651
+sscm             0.843        0.826        0.860      8.8439
+sscm_global      0.847        0.826        0.867      8.9650
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.896        0.706      7.0362
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.884        0.972        0.795     10.5754
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +29.7 us/item (plug-in 35.9 us/item)
+
+=== alpha=0.2  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.958  P(in|linear)=0.953 P(in|log)=0.964  (target >= 0.95)  size 1.687  empty 0.000
+set[global]   marg hit 0.956  P(in|linear)=0.978 P(in|log)=0.932  size 1.824
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.804        0.795        0.812      7.0068
+union            0.848        0.827        0.869      9.0651
+sscm             0.833        0.825        0.841      8.5189
+sscm_global      0.842        0.825        0.860      8.7352
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.896        0.706      7.0362
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.878        0.969        0.785     10.3900
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +23.9 us/item (plug-in 35.9 us/item)
+
+=== alpha=0.2  delta=0.1  detector flip=0.25 ===
+set[mondrian]  marg hit 0.909  P(in|linear)=0.902 P(in|log)=0.917  (target >= 0.90)  size 1.534  empty 0.000
+set[global]   marg hit 0.903  P(in|linear)=0.958 P(in|log)=0.848  size 1.617
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.804        0.795        0.812      7.0068
+union            0.848        0.827        0.869      9.0651
+sscm             0.825        0.824        0.827      8.3286
+sscm_global      0.833        0.824        0.842      8.4170
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.801        0.896        0.706      7.0362
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.865        0.962        0.767      9.9714
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +19.2 us/item (plug-in 36.0 us/item)
+
+=== alpha=0.2  delta=0.02  detector flip=0.4 ===
+set[mondrian]  marg hit 0.987  P(in|linear)=0.983 P(in|log)=0.991  (target >= 0.98)  size 1.942  empty 0.000
+set[global]   marg hit 0.985  P(in|linear)=0.988 P(in|log)=0.983  size 1.963
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.793        0.814      7.0061
+union            0.848        0.827        0.869      9.0651
+sscm             0.846        0.826        0.866      8.9641
+sscm_global      0.847        0.826        0.868      9.0057
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.802        0.914        0.689      6.5928
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.886        0.974        0.796     10.6204
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +31.7 us/item (plug-in 35.7 us/item)
+
+=== alpha=0.2  delta=0.05  detector flip=0.4 ===
+set[mondrian]  marg hit 0.960  P(in|linear)=0.954 P(in|log)=0.965  (target >= 0.95)  size 1.818  empty 0.000
+set[global]   marg hit 0.959  P(in|linear)=0.979 P(in|log)=0.939  size 1.899
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.793        0.814      7.0061
+union            0.848        0.827        0.869      9.0651
+sscm             0.841        0.826        0.856      8.7474
+sscm_global      0.846        0.826        0.865      8.9059
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.802        0.914        0.689      6.5928
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.880        0.972        0.787     10.4697
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +28.0 us/item (plug-in 35.7 us/item)
+
+=== alpha=0.2  delta=0.1  detector flip=0.4 ===
+set[mondrian]  marg hit 0.913  P(in|linear)=0.902 P(in|log)=0.925  (target >= 0.90)  size 1.661  empty 0.000
+set[global]   marg hit 0.913  P(in|linear)=0.957 P(in|log)=0.868  size 1.781
+method        marginal   cov|linear      cov|log   med width
+global           0.803        0.816        0.790      7.8774
+plugin           0.803        0.793        0.814      7.0061
+union            0.848        0.827        0.869      9.0651
+sscm             0.833        0.824        0.841      8.5212
+sscm_global      0.842        0.825        0.858      8.6997
+oracle           0.804        0.804        0.805      7.1441
+cqr_global       0.800        0.945        0.654      7.4288
+cqr_plugin       0.802        0.914        0.689      6.5928
+cqr_union        0.889        0.978        0.800     10.6953
+cqr_sscm         0.871        0.969        0.771     10.2116
+cqr_oracle       0.802        0.804        0.799      7.4491
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +23.2 us/item (plug-in 35.7 us/item)
+
+DONE
++ for RATE in 0.2 0.4 0.6 0.8
++ echo '===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.2 ====='
+===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.2 =====
++ python3 /workspace/rehan1/cfmc/src/sscm5.py --meas /workspace/rehan1/cfmc/runs/laneM_rawmeas/results/qwen25vl7b_raw.jsonl --det /workspace/rehan1/cfmc/runs/laneF_detector/results/detect_qwen25vl.jsonl --group scale --heuristic u_sample --setcal mondrian --splits 200 --alpha 0.2 --deltas 0.02,0.05,0.1 --asym log:0.2
+qwen25vl7b_raw.jsonl: 1280 items, group=scale, heuristic=u_sample, setcal=mondrian
+
+=== alpha=0.2  delta=0.02  detector asym log:0.2 ===
+set[mondrian]  marg hit 0.985  P(in|linear)=0.982 P(in|log)=0.987  (target >= 0.98)  size 1.565  empty 0.000
+set[global]   marg hit 0.986  P(in|linear)=1.000 P(in|log)=0.971  size 1.900
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.801        0.795        0.807      6.8683
+union            0.846        0.827        0.866      8.9889
+sscm             0.819        0.826        0.813      8.2341
+sscm_global      0.843        0.826        0.861      8.8065
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.801        0.858        0.745      6.7488
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.883        0.970        0.796     10.5793
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +21.6 us/item (plug-in 35.5 us/item)
+
+=== alpha=0.2  delta=0.05  detector asym log:0.2 ===
+set[mondrian]  marg hit 0.958  P(in|linear)=0.954 P(in|log)=0.962  (target >= 0.95)  size 1.523  empty 0.000
+set[global]   marg hit 0.957  P(in|linear)=1.000 P(in|log)=0.915  size 1.720
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.801        0.795        0.807      6.8683
+union            0.846        0.827        0.866      8.9889
+sscm             0.819        0.825        0.813      8.1778
+sscm_global      0.836        0.825        0.846      8.4697
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.801        0.858        0.745      6.7488
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.875        0.964        0.786     10.3267
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +20.5 us/item (plug-in 35.2 us/item)
+
+=== alpha=0.2  delta=0.1  detector asym log:0.2 ===
+set[mondrian]  marg hit 0.910  P(in|linear)=0.902 P(in|log)=0.918  (target >= 0.90)  size 1.447  empty 0.000
+set[global]   marg hit 0.907  P(in|linear)=1.000 P(in|log)=0.815  size 1.207
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.801        0.795        0.807      6.8683
+union            0.846        0.827        0.866      8.9889
+sscm             0.818        0.824        0.812      8.0985
+sscm_global      0.814        0.812        0.816      7.5868
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.801        0.858        0.745      6.7488
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.861        0.954        0.768      9.8464
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +17.6 us/item (plug-in 35.2 us/item)
+
+DONE
++ for RATE in 0.2 0.4 0.6 0.8
++ echo '===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.4 ====='
+===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.4 =====
++ python3 /workspace/rehan1/cfmc/src/sscm5.py --meas /workspace/rehan1/cfmc/runs/laneM_rawmeas/results/qwen25vl7b_raw.jsonl --det /workspace/rehan1/cfmc/runs/laneF_detector/results/detect_qwen25vl.jsonl --group scale --heuristic u_sample --setcal mondrian --splits 200 --alpha 0.2 --deltas 0.02,0.05,0.1 --asym log:0.4
+qwen25vl7b_raw.jsonl: 1280 items, group=scale, heuristic=u_sample, setcal=mondrian
+
+=== alpha=0.2  delta=0.02  detector asym log:0.4 ===
+set[mondrian]  marg hit 0.985  P(in|linear)=0.982 P(in|log)=0.989  (target >= 0.98)  size 1.671  empty 0.000
+set[global]   marg hit 0.987  P(in|linear)=1.000 P(in|log)=0.974  size 1.946
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.790        0.814      6.6970
+union            0.846        0.827        0.866      8.9889
+sscm             0.826        0.826        0.827      8.4308
+sscm_global      0.845        0.826        0.864      8.8971
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.800        0.877        0.724      6.0778
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.884        0.972        0.796     10.6493
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +26.0 us/item (plug-in 34.1 us/item)
+
+=== alpha=0.2  delta=0.05  detector asym log:0.4 ===
+set[mondrian]  marg hit 0.960  P(in|linear)=0.954 P(in|log)=0.966  (target >= 0.95)  size 1.637  empty 0.000
+set[global]   marg hit 0.961  P(in|linear)=1.000 P(in|log)=0.923  size 1.867
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.790        0.814      6.6970
+union            0.846        0.827        0.866      8.9889
+sscm             0.826        0.825        0.826      8.3879
+sscm_global      0.843        0.826        0.860      8.7691
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.800        0.877        0.724      6.0778
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.878        0.969        0.788     10.4709
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +24.9 us/item (plug-in 33.8 us/item)
+
+=== alpha=0.2  delta=0.1  detector asym log:0.4 ===
+set[mondrian]  marg hit 0.913  P(in|linear)=0.902 P(in|log)=0.924  (target >= 0.90)  size 1.579  empty 0.000
+set[global]   marg hit 0.915  P(in|linear)=1.000 P(in|log)=0.831  size 1.721
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.790        0.814      6.6970
+union            0.846        0.827        0.866      8.9889
+sscm             0.825        0.825        0.826      8.3228
+sscm_global      0.837        0.825        0.849      8.5210
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.800        0.877        0.724      6.0778
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.868        0.964        0.773     10.1871
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +22.8 us/item (plug-in 33.7 us/item)
+
+DONE
++ for RATE in 0.2 0.4 0.6 0.8
++ echo '===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.6 ====='
+===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.6 =====
++ python3 /workspace/rehan1/cfmc/src/sscm5.py --meas /workspace/rehan1/cfmc/runs/laneM_rawmeas/results/qwen25vl7b_raw.jsonl --det /workspace/rehan1/cfmc/runs/laneF_detector/results/detect_qwen25vl.jsonl --group scale --heuristic u_sample --setcal mondrian --splits 200 --alpha 0.2 --deltas 0.02,0.05,0.1 --asym log:0.6
+qwen25vl7b_raw.jsonl: 1280 items, group=scale, heuristic=u_sample, setcal=mondrian
+
+=== alpha=0.2  delta=0.02  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.987  P(in|linear)=0.982 P(in|log)=0.992  (target >= 0.98)  size 1.777  empty 0.000
+set[global]   marg hit 0.988  P(in|linear)=1.000 P(in|log)=0.976  size 1.961
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.786        0.818      6.5935
+union            0.846        0.827        0.866      8.9889
+sscm             0.833        0.826        0.840      8.6287
+sscm_global      0.846        0.826        0.865      8.9290
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.802        0.889        0.715      6.0433
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.886        0.974        0.798     10.7027
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.780
+  overhead vs plug-in: +31.2 us/item (plug-in 33.4 us/item)
+
+=== alpha=0.2  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.961  P(in|linear)=0.954 P(in|log)=0.968  (target >= 0.95)  size 1.740  empty 0.000
+set[global]   marg hit 0.961  P(in|linear)=1.000 P(in|log)=0.923  size 1.911
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.786        0.818      6.5935
+union            0.846        0.827        0.866      8.9889
+sscm             0.833        0.826        0.840      8.5817
+sscm_global      0.844        0.826        0.863      8.8601
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.802        0.889        0.715      6.0433
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.879        0.969        0.788     10.5351
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.750
+  overhead vs plug-in: +29.1 us/item (plug-in 32.3 us/item)
+
+=== alpha=0.2  delta=0.1  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.914  P(in|linear)=0.902 P(in|log)=0.926  (target >= 0.90)  size 1.689  empty 0.000
+set[global]   marg hit 0.918  P(in|linear)=1.000 P(in|log)=0.837  size 1.813
+method        marginal   cov|linear      cov|log   med width
+global           0.801        0.816        0.786      7.7946
+plugin           0.802        0.786        0.818      6.5935
+union            0.846        0.827        0.866      8.9889
+sscm             0.832        0.825        0.839      8.5322
+sscm_global      0.842        0.825        0.858      8.7007
+oracle           0.802        0.804        0.800      7.0892
+cqr_global       0.799        0.944        0.655      7.4509
+cqr_plugin       0.802        0.889        0.715      6.0433
+cqr_union        0.890        0.978        0.802     10.7846
+cqr_sscm         0.871        0.968        0.774     10.3060
+cqr_oracle       0.801        0.801        0.801      7.5494
+  Thm2 floor (group-conditional): 0.700
+  overhead vs plug-in: +27.3 us/item (plug-in 32.3 us/item)
+
+DONE
++ for RATE in 0.2 0.4 0.6 0.8
++ echo '===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.8 ====='
+===== CQR heuristic=u_sample group=scale alpha=0.2 asym rate=0.8 =====
++ python3 /workspace/rehan1/cfmc/src/sscm5.py --meas /workspace/rehan1/cfmc/runs/laneM_rawmeas/results/qwen25vl7b_raw.jsonl --det /workspace/rehan1/cfmc/runs/laneF_detector/results/detect_qwen25vl.jsonl --group scale --heuristic u_sample --setcal mondrian --splits 200 --alpha 0.2 --deltas 0.02,0.05,0.1 --asym log:0.8

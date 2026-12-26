@@ -1,0 +1,30 @@
+runs/laneT_families/split/fam7b_raw_fam.jsonl: 1280 items
+
+median relative error by factor
+  family         area=0.0182 (n=320)  bar=0.0340 (n=320)  line=0.0161 (n=320)  scatter=0.0169 (n=320)
+  scale          linear=0.0107 (n=640)  log=0.0481 (n=640)
+  gridlines      off=0.0194 (n=640)  on=0.0196 (n=640)
+  origin         offset=0.0188 (n=640)  zero=0.0197 (n=640)
+  unit_prefixed  False=0.0191 (n=640)  True=0.0196 (n=640)
+  n_marks        20=0.0191 (n=640)  5=0.0197 (n=640)
+
+scale effect WITHIN each family (this is the paper's main claim)
+  family        linear       log   ratio   n_lin  n_log
+  area          0.0098    0.0524    5.37     160    160
+  bar           0.0157    0.0798    5.09     160    160
+  line          0.0098    0.0376    3.86     160    160
+  scatter       0.0096    0.0367    3.85     160    160
+
+error tail, all items
+  p50 0.0194
+  p75 0.0546
+  p90 0.1220
+  p95 0.2654
+  p99 0.5486
+  max 0.9971
+
+within-5% accuracy by family
+  area       0.7344  (n=320)
+  bar        0.5906  (n=320)
+  line       0.8094  (n=320)
+  scatter    0.8000  (n=320)

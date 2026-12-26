@@ -1,0 +1,25 @@
+grid configs parsed: 432
+
+=== Table: worst-true-group undercoverage (Mondrian set cal) ===
+score            detector      global   plugin    union     sscm   oracle  w/plug  w/union    n
+u_sample         clean         0.0242  -0.0042  -0.0157  -0.0042  -0.0042    1.00     0.77   18
+u_sample         symmetric     0.0245   0.0053  -0.0157  -0.0116  -0.0020    1.27     0.95   54
+u_sample         asymmetric    0.0260   0.0095  -0.0137  -0.0104  -0.0010    1.31     0.93   72
+u_prompt         clean         0.0453  -0.0033  -0.0355  -0.0033  -0.0033    1.00     0.67   18
+u_prompt         symmetric     0.0448   0.0072  -0.0342  -0.0175  -0.0013    1.36     0.90   54
+u_prompt         asymmetric    0.0492   0.0102  -0.0337  -0.0151  -0.0005    1.39     0.91   72
+u_stated         clean         0.0465  -0.0020  -0.0087  -0.0020  -0.0020    1.00     0.73   18
+u_stated         symmetric     0.0480   0.0279  -0.0065   0.0006  -0.0028    1.27     0.96   54
+u_stated         asymmetric    0.0512   0.0316  -0.0043   0.0020  -0.0003    1.33     0.96   72
+
+=== counts ===
+  total            432
+  degraded         378
+  floor_viol       0
+  sscm_ge_plugin   378
+  sscm_le_union    378
+  strict_both      378
+  clean_eq         54
+  clean            54
+  setmiss_mond     0
+  setmiss_glob     261
