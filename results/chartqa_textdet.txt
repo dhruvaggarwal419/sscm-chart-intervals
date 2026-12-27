@@ -1,0 +1,360 @@
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_sample  setcal=mondrian
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[mondrian] marg hit 0.983  P(in|human)=0.983 P(in|machine)=0.983  size 1.097  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.910        0.903        0.914      0.6154
+sscm_global      0.904        0.901        0.906      0.5215
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        +0.0045 +- 0.0009*
+    worst-group cov, SSCM - oracle         +0.0042 +- 0.0007*
+    worst-group cov, SSCM - union          -0.0135 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0600 +- 0.0021*
+    median width, SSCM - union             -3.3581 +- 0.3300*
+    median width, SSCM - plug-in           +0.3346 +- 0.0625*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[mondrian] marg hit 0.970  P(in|human)=0.956 P(in|machine)=0.978  size 1.006  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.903        0.899        0.906      0.4938
+sscm_global      0.903        0.899        0.906      0.4892
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0011 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0014 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0190 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0545 +- 0.0021*
+    median width, SSCM - union             -3.7002 +- 0.3614*
+    median width, SSCM - plug-in           -0.0075 +- 0.0140 
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[mondrian] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.903        0.899        0.906      0.4891
+sscm_global      0.903        0.899        0.906      0.4891
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0013 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0016 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0192 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0543 +- 0.0021*
+    median width, SSCM - union             -3.7122 +- 0.3625*
+    median width, SSCM - plug-in           -0.0195 +- 0.0135 
+
+DONE
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_sample  setcal=global
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.904        0.901        0.906      0.5215
+sscm_global      0.904        0.901        0.906      0.5215
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        +0.0001 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0002 +- 0.0003 
+    worst-group cov, SSCM - union          -0.0179 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0556 +- 0.0021*
+    median width, SSCM - union             -3.6403 +- 0.3567*
+    median width, SSCM - plug-in           +0.0523 +- 0.0173*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.903        0.899        0.906      0.4892
+sscm_global      0.903        0.899        0.906      0.4892
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0013 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0016 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0192 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0543 +- 0.0021*
+    median width, SSCM - union             -3.7119 +- 0.3624*
+    median width, SSCM - plug-in           -0.0193 +- 0.0135 
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.902        0.832        0.945      0.3578
+plugin           0.904        0.898        0.908      0.5113
+union            0.945        0.905        0.969      3.0223
+sscm             0.903        0.899        0.906      0.4891
+sscm_global      0.903        0.899        0.906      0.4891
+oracle           0.904        0.905        0.903      0.4837
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0013 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0016 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0192 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0543 +- 0.0021*
+    median width, SSCM - union             -3.7122 +- 0.3625*
+    median width, SSCM - plug-in           -0.0195 +- 0.0135 
+
+DONE
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_prompt  setcal=mondrian
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[mondrian] marg hit 0.983  P(in|human)=0.983 P(in|machine)=0.983  size 1.097  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.910        0.902        0.916      2.0000
+sscm_global      0.905        0.900        0.908      1.4946
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        +0.0038 +- 0.0009*
+    worst-group cov, SSCM - oracle         +0.0043 +- 0.0007*
+    worst-group cov, SSCM - union          -0.0117 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0647 +- 0.0017*
+    median width, SSCM - union            -14.5956 +- 0.6943*
+    median width, SSCM - plug-in           +1.0993 +- 0.1304*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[mondrian] marg hit 0.970  P(in|human)=0.956 P(in|machine)=0.978  size 1.006  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.903        0.896        0.908      1.3664
+sscm_global      0.903        0.895        0.908      1.3382
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0024 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0019 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0179 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0585 +- 0.0017*
+    median width, SSCM - union            -15.7589 +- 0.7302*
+    median width, SSCM - plug-in           -0.0639 +- 0.0216*
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[mondrian] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.903        0.895        0.908      1.3374
+sscm_global      0.903        0.895        0.908      1.3374
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0031 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0026 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0186 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0578 +- 0.0017*
+    median width, SSCM - union            -15.7943 +- 0.7313*
+    median width, SSCM - plug-in           -0.0993 +- 0.0210*
+
+DONE
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_prompt  setcal=global
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.905        0.900        0.908      1.4946
+sscm_global      0.905        0.900        0.908      1.4946
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0006 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0001 +- 0.0003 
+    worst-group cov, SSCM - union          -0.0161 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0603 +- 0.0017*
+    median width, SSCM - union            -15.6135 +- 0.7263*
+    median width, SSCM - plug-in           +0.0814 +- 0.0234*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.903        0.895        0.908      1.3382
+sscm_global      0.903        0.895        0.908      1.3382
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0031 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0026 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0186 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0578 +- 0.0017*
+    median width, SSCM - union            -15.7938 +- 0.7313*
+    median width, SSCM - plug-in           -0.0989 +- 0.0210*
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.903        0.827        0.951      1.0453
+plugin           0.905        0.897        0.910      1.4484
+union            0.953        0.903        0.984     16.2857
+sscm             0.903        0.895        0.908      1.3374
+sscm_global      0.903        0.895        0.908      1.3374
+oracle           0.905        0.903        0.905      1.3158
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0031 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0026 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0186 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0578 +- 0.0017*
+    median width, SSCM - union            -15.7943 +- 0.7313*
+    median width, SSCM - plug-in           -0.0993 +- 0.0210*
+
+DONE
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_stated  setcal=mondrian
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[mondrian] marg hit 0.983  P(in|human)=0.983 P(in|machine)=0.983  size 1.097  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.909        0.901        0.914      1.0088
+sscm_global      0.905        0.901        0.907      0.8092
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        +0.0052 +- 0.0008*
+    worst-group cov, SSCM - oracle         +0.0049 +- 0.0006*
+    worst-group cov, SSCM - union          -0.0100 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0664 +- 0.0020*
+    median width, SSCM - union             -4.1324 +- 0.2067*
+    median width, SSCM - plug-in           +0.2876 +- 0.0297*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[mondrian] marg hit 0.970  P(in|human)=0.956 P(in|machine)=0.978  size 1.006  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.903        0.897        0.906      0.7691
+sscm_global      0.902        0.895        0.906      0.7588
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0004 +- 0.0007 
+    worst-group cov, SSCM - oracle         -0.0007 +- 0.0003 
+    worst-group cov, SSCM - union          -0.0157 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0608 +- 0.0020*
+    median width, SSCM - union             -4.4232 +- 0.2091*
+    median width, SSCM - plug-in           -0.0031 +- 0.0096 
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[mondrian] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.902        0.895        0.906      0.7585
+sscm_global      0.902        0.895        0.906      0.7585
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0018 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0021 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0171 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0593 +- 0.0020*
+    median width, SSCM - union             -4.4371 +- 0.2095*
+    median width, SSCM - plug-in           -0.0170 +- 0.0093 
+
+DONE
+chartqa_qwen25vl7b_raw.jsonl: 1343 items  groups {'human': 515, 'machine': 828}  heuristic=u_stated  setcal=global
+
+=== alpha=0.1  delta=0.02  detector flip=0.0 ===
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+set[global  ] marg hit 0.982  P(in|human)=0.974 P(in|machine)=0.986  size 1.041  (target >= 0.98)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.905        0.901        0.907      0.8092
+sscm_global      0.905        0.901        0.907      0.8092
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.880
+  paired over splits:
+    worst-group cov, SSCM - plug-in        +0.0020 +- 0.0007*
+    worst-group cov, SSCM - oracle         +0.0017 +- 0.0003*
+    worst-group cov, SSCM - union          -0.0133 +- 0.0014*
+    worst-group cov, SSCM - global         +0.0632 +- 0.0020*
+    median width, SSCM - union             -4.3658 +- 0.2076*
+    median width, SSCM - plug-in           +0.0543 +- 0.0118*
+
+=== alpha=0.1  delta=0.05  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.95)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.902        0.895        0.906      0.7588
+sscm_global      0.902        0.895        0.906      0.7588
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.850
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0017 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0021 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0170 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0594 +- 0.0020*
+    median width, SSCM - union             -4.4366 +- 0.2095*
+    median width, SSCM - plug-in           -0.0166 +- 0.0093 
+
+=== alpha=0.1  delta=0.1  detector flip=0.0 ===
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+set[global  ] marg hit 0.966  P(in|human)=0.947 P(in|machine)=0.978  size 1.000  (target >= 0.90)
+method        marginal    cov|human  cov|machine   med width
+global           0.901        0.825        0.949      1.6795
+plugin           0.903        0.895        0.908      0.7856
+union            0.943        0.902        0.968      3.9842
+sscm             0.902        0.895        0.906      0.7585
+sscm_global      0.902        0.895        0.906      0.7585
+oracle           0.903        0.902        0.904      0.7817
+  Thm2 floor (group-conditional): 0.800
+  paired over splits:
+    worst-group cov, SSCM - plug-in        -0.0018 +- 0.0006*
+    worst-group cov, SSCM - oracle         -0.0021 +- 0.0004*
+    worst-group cov, SSCM - union          -0.0171 +- 0.0013*
+    worst-group cov, SSCM - global         +0.0593 +- 0.0020*
+    median width, SSCM - union             -4.4371 +- 0.2095*
+    median width, SSCM - plug-in           -0.0170 +- 0.0093 
+
+DONE

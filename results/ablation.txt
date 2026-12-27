@@ -1,0 +1,32 @@
+=== (a) set construction ===
+mode                      n sethit worst   size  cov worst  floor viol  med width
+Mondrian (matched)       18        0.972  1.464      0.907        0/18     16.297
+  vs global              18        0.946  1.539      0.907        0/18     16.439
+Mondrian (matched)       18        0.972  1.464      0.907        0/18     16.297
+  vs topk(k=1)           18        0.716  1.000      0.888        2/18     14.337
+Mondrian (matched)       12        0.976  1.365      0.906        0/12     15.991
+  vs topk(k=2)           12        1.000  2.000      0.917        0/12     17.752
+Mondrian (matched)       18        0.972  1.464      0.907        0/18     16.297
+  vs thresh(tau=0.1)     18        0.716  1.000      0.888        2/18     14.337
+Mondrian (matched)        6        0.966  1.661      0.908         0/6     16.614
+  vs thresh(tau=0.3)      6        0.401  1.000      0.872         1/6     14.461
+
+=== (b) CQR base family: 232 configurations ===
+method        worst cov  med width  floor viol
+global            0.848     17.873      60/232
+cqr_global        0.827     16.718      98/232
+plugin            0.871     14.182      25/232
+cqr_plugin        0.860     11.606      50/232
+union             0.895     18.123       0/232
+cqr_union         0.889     16.262       0/232
+sscm              0.889     15.958       0/232
+cqr_sscm          0.882     12.793       0/232
+oracle            0.886     12.201       0/232
+cqr_oracle        0.885     11.162       0/232
+  CQR-SSCM strictly beats both CQR baselines in 192 of 232 degraded configurations
+
+=== (c) detector-quality sweep: 120 configurations ===
+  floor violations 0/120   SSCM >= plug-in on worst group 120/120   SSCM <= union width 120/120
+
+=== (c) Qwen2.5-VL-3B: 24 configurations ===
+  floor violations 0/24   SSCM >= plug-in on worst group 24/24   SSCM <= union width 24/24

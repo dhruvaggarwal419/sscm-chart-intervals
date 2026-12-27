@@ -1,0 +1,160 @@
+fam7b_raw_area.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.989  P(in|linear)=1.000 P(in|log)=0.978  (target >= 0.95)  size 1.782  empty 0.000
+set[global]   marg hit 0.965  P(in|linear)=1.000 P(in|log)=0.930  size 1.932
+method        marginal   cov|linear      cov|log   med width
+global           0.905        1.000        0.810     22.9472
+plugin           0.914        0.996        0.832     20.5738
+union            0.955        1.000        0.910     39.6362
+sscm             0.949        0.997        0.901     39.1758
+sscm_global      0.940        0.996        0.883     38.2521
+oracle           0.911        0.912        0.910     10.2152
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.5 us/item (plug-in 3.8 us/item)
+
+DONE
+fam7b_raw_area.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.966  P(in|linear)=0.962 P(in|log)=0.970  (target >= 0.95)  size 1.717  empty 0.000
+set[global]   marg hit 0.957  P(in|linear)=0.987 P(in|log)=0.927  size 1.830
+method        marginal   cov|linear      cov|log   med width
+global           0.902        1.000        0.804     22.7130
+plugin           0.911        0.985        0.837     19.4266
+union            0.956        1.000        0.912     41.6475
+sscm             0.948        0.997        0.900     40.6836
+sscm_global      0.939        0.993        0.885     39.2731
+oracle           0.911        0.910        0.912     10.1963
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +2.9 us/item (plug-in 4.3 us/item)
+
+DONE
+fam7b_raw_bar.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.986  P(in|linear)=1.000 P(in|log)=0.972  (target >= 0.95)  size 1.776  empty 0.000
+set[global]   marg hit 0.962  P(in|linear)=1.000 P(in|log)=0.923  size 1.920
+method        marginal   cov|linear      cov|log   med width
+global           0.900        0.951        0.848     73.3347
+plugin           0.911        0.944        0.878     67.9760
+union            0.942        0.965        0.920     93.6288
+sscm             0.939        0.965        0.912     86.7254
+sscm_global      0.937        0.965        0.909     88.1519
+oracle           0.908        0.910        0.907     56.8632
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.5 us/item (plug-in 3.8 us/item)
+
+DONE
+fam7b_raw_bar.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.963  P(in|linear)=0.959 P(in|log)=0.967  (target >= 0.95)  size 1.707  empty 0.000
+set[global]   marg hit 0.956  P(in|linear)=0.985 P(in|log)=0.927  size 1.826
+method        marginal   cov|linear      cov|log   med width
+global           0.901        0.947        0.854     75.6587
+plugin           0.910        0.938        0.882     67.1289
+union            0.945        0.964        0.926     98.1062
+sscm             0.939        0.964        0.915     91.4937
+sscm_global      0.938        0.963        0.912     92.2945
+oracle           0.910        0.906        0.914     57.7022
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +2.8 us/item (plug-in 4.3 us/item)
+
+DONE
+fam7b_raw_fam.jsonl: 1280 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.985  P(in|linear)=1.000 P(in|log)=0.969  (target >= 0.95)  size 1.774  empty 0.000
+set[global]   marg hit 0.965  P(in|linear)=1.000 P(in|log)=0.930  size 1.928
+method        marginal   cov|linear      cov|log   med width
+global           0.900        0.978        0.822     22.8028
+plugin           0.901        0.974        0.828     20.4456
+union            0.947        0.990        0.905     33.8406
+sscm             0.940        0.987        0.894     32.8267
+sscm_global      0.933        0.986        0.880     31.7500
+oracle           0.904        0.904        0.903     11.1919
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.6 us/item (plug-in 4.3 us/item)
+
+DONE
+fam7b_raw_fam.jsonl: 1280 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.960  P(in|linear)=0.952 P(in|log)=0.968  (target >= 0.95)  size 1.647  empty 0.000
+set[global]   marg hit 0.959  P(in|linear)=0.988 P(in|log)=0.929  size 1.833
+method        marginal   cov|linear      cov|log   med width
+global           0.898        0.976        0.820     21.9413
+plugin           0.901        0.968        0.834     17.9007
+union            0.945        0.989        0.902     33.3120
+sscm             0.938        0.986        0.889     32.1584
+sscm_global      0.931        0.984        0.877     31.2858
+oracle           0.900        0.900        0.900     11.0329
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +2.7 us/item (plug-in 4.7 us/item)
+
+DONE
+fam7b_raw_line.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.985  P(in|linear)=1.000 P(in|log)=0.970  (target >= 0.95)  size 1.768  empty 0.000
+set[global]   marg hit 0.966  P(in|linear)=1.000 P(in|log)=0.932  size 1.922
+method        marginal   cov|linear      cov|log   med width
+global           0.899        0.997        0.800     12.0390
+plugin           0.911        0.986        0.837     11.0045
+union            0.956        1.000        0.913     18.3541
+sscm             0.951        0.999        0.903     18.0748
+sscm_global      0.945        0.999        0.892     17.8769
+oracle           0.912        0.911        0.913      8.4919
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.5 us/item (plug-in 3.8 us/item)
+
+DONE
+fam7b_raw_line.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.964  P(in|linear)=0.961 P(in|log)=0.967  (target >= 0.95)  size 1.767  empty 0.000
+set[global]   marg hit 0.957  P(in|linear)=0.980 P(in|log)=0.933  size 1.826
+method        marginal   cov|linear      cov|log   med width
+global           0.898        0.998        0.798     11.9808
+plugin           0.903        0.977        0.830     10.6620
+union            0.952        1.000        0.904     17.7371
+sscm             0.946        0.998        0.894     17.4491
+sscm_global      0.941        0.998        0.884     17.1733
+oracle           0.910        0.916        0.904      8.4876
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.0 us/item (plug-in 4.5 us/item)
+
+DONE
+fam7b_raw_scatter.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector asym log:0.6 ===
+set[mondrian]  marg hit 0.986  P(in|linear)=1.000 P(in|log)=0.973  (target >= 0.95)  size 1.781  empty 0.000
+set[global]   marg hit 0.969  P(in|linear)=1.000 P(in|log)=0.937  size 1.941
+method        marginal   cov|linear      cov|log   med width
+global           0.899        0.999        0.798     20.0304
+plugin           0.911        0.995        0.826     16.5911
+union            0.956        1.000        0.912     36.6517
+sscm             0.950        0.995        0.905     35.9997
+sscm_global      0.943        0.993        0.892     35.4598
+oracle           0.913        0.914        0.912     10.9085
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +3.5 us/item (plug-in 3.8 us/item)
+
+DONE
+fam7b_raw_scatter.jsonl: 320 items, group=scale, heuristic=u_stated, setcal=mondrian
+
+=== alpha=0.1  delta=0.05  detector flip=0.25 ===
+set[mondrian]  marg hit 0.963  P(in|linear)=0.956 P(in|log)=0.971  (target >= 0.95)  size 1.611  empty 0.000
+set[global]   marg hit 0.956  P(in|linear)=0.996 P(in|log)=0.917  size 1.829
+method        marginal   cov|linear      cov|log   med width
+global           0.899        0.999        0.800     19.5352
+plugin           0.912        0.988        0.836     16.6094
+union            0.952        1.000        0.904     34.5262
+sscm             0.946        0.996        0.895     33.0855
+sscm_global      0.935        0.996        0.874     32.5755
+oracle           0.909        0.914        0.904     10.8976
+  Thm2 floor (group-conditional): 0.850
+  overhead vs plug-in: +2.8 us/item (plug-in 4.3 us/item)
+
+DONE
